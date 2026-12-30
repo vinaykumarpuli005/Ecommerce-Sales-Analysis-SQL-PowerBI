@@ -1,5 +1,12 @@
 # E-commerce Sales Analysis Using SQL Server and Power BI
 
+[![SQL Server](https://img.shields.io/badge/sql--server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](#)
+[![Power BI](https://img.shields.io/badge/power--bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](#)
+[![DAX](https://img.shields.io/badge/DAX-00A1E4?style=for-the-badge)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+> **Result:** £8.91M revenue across 19K orders and 4K customers, cleaned and analyzed in SQL Server, visualized in an interactive Power BI dashboard with KPI cards, DAX measures, and slicers.
+
 ## Project Overview
 This is an end-to-end data analysis project using SQL Server and Power BI. The project focuses on cleaning online retail transaction data, creating analysis-ready SQL views, and building an interactive Power BI dashboard to analyze revenue, orders, customers, products, and country-wise sales performance.
 
